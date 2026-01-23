@@ -19,7 +19,7 @@ using namespace std;
 /// <returns></returns>
 
 // Solution By [ Mo Ali ] // First I cont solve this problem, but after two hourse showed solve it.Then I can solve it
-/*
+
 string ReadString(string Message)
 {
 	string FullString = "";
@@ -51,10 +51,10 @@ vector <string> Split(string S1, string delimiter = " ")
 
 	return vSplit;
 }
-*/
+
 
 // Solution By [ Dr. Abu-Hadhoud ]
-/*
+
 string ReadString()
 {
 	string S1;
@@ -85,12 +85,12 @@ vector<string> SplitString(string S1, string Delim)
 	}
 	return vString;
 }
-*/
 
-//int main()
-//{
+
+int main()
+{
 	// Solution By [ Mo Ali ]
-	/*vector <string> vSpl;
+	vector <string> vSpl;
 	string S1 = ReadString("Please enter your string?");
 
 	vSpl = Split(S1, " ");
@@ -99,24 +99,24 @@ vector<string> SplitString(string S1, string Delim)
 	for (string& Item : vSpl)
 	{
 		cout << Item << endl;
-	}*/
-	//cout << endl;
-	//string S2 = "Mohammed,Ali,Alaa,Ahmed";
-	//vSpl = Split(S2, ",");
-	//for (string& Item : vSpl)
-	//{
-	//	cout << Item << endl;
-	//}
+	}
+	cout << endl;
+	string S2 = "Mohammed,Ali,Alaa,Ahmed";
+	vSpl = Split(S2, ",");
+	for (string& Item : vSpl)
+	{
+		cout << Item << endl;
+	}
 
 
 	// Solution By [ Dr. Abu-Hadhoud ]
-	/*vector<string> vString;
+	vector<string> vString;
 	vString = SplitString(ReadString(), " ");
 	cout << "\nTokens = " << vString.size() << endl;
 	for (string& s : vString)
 	{
 		cout << s << endl;
-	}*/
+	}
 
-//	return 0;
-//}
+	return 0;
+}
